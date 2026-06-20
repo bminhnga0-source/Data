@@ -1,0 +1,601 @@
+case,t,criterion,satisfied
+Correct convergence,1,dominance,0
+Correct convergence,2,dominance,0
+Correct convergence,3,dominance,0
+Correct convergence,4,dominance,0
+Correct convergence,5,dominance,0
+Correct convergence,6,dominance,0
+Correct convergence,7,dominance,0
+Correct convergence,8,dominance,0
+Correct convergence,9,dominance,0
+Correct convergence,10,dominance,0
+Correct convergence,11,dominance,0
+Correct convergence,12,dominance,0
+Correct convergence,13,dominance,0
+Correct convergence,14,dominance,0
+Correct convergence,15,dominance,0
+Correct convergence,16,dominance,0
+Correct convergence,17,dominance,0
+Correct convergence,18,dominance,0
+Correct convergence,19,dominance,0
+Correct convergence,20,dominance,0
+Correct convergence,21,dominance,1
+Correct convergence,22,dominance,1
+Correct convergence,23,dominance,1
+Correct convergence,24,dominance,1
+Correct convergence,25,dominance,1
+Correct convergence,26,dominance,1
+Correct convergence,27,dominance,1
+Correct convergence,28,dominance,1
+Correct convergence,29,dominance,1
+Correct convergence,30,dominance,1
+Correct convergence,31,dominance,1
+Correct convergence,32,dominance,1
+Correct convergence,33,dominance,1
+Correct convergence,34,dominance,1
+Correct convergence,35,dominance,1
+Correct convergence,36,dominance,1
+Correct convergence,37,dominance,1
+Correct convergence,38,dominance,1
+Correct convergence,39,dominance,1
+Correct convergence,40,dominance,1
+Correct convergence,1,stability,0
+Correct convergence,2,stability,0
+Correct convergence,3,stability,0
+Correct convergence,4,stability,0
+Correct convergence,5,stability,1
+Correct convergence,6,stability,1
+Correct convergence,7,stability,1
+Correct convergence,8,stability,1
+Correct convergence,9,stability,1
+Correct convergence,10,stability,1
+Correct convergence,11,stability,1
+Correct convergence,12,stability,0
+Correct convergence,13,stability,0
+Correct convergence,14,stability,0
+Correct convergence,15,stability,0
+Correct convergence,16,stability,0
+Correct convergence,17,stability,0
+Correct convergence,18,stability,0
+Correct convergence,19,stability,0
+Correct convergence,20,stability,1
+Correct convergence,21,stability,1
+Correct convergence,22,stability,1
+Correct convergence,23,stability,1
+Correct convergence,24,stability,1
+Correct convergence,25,stability,1
+Correct convergence,26,stability,1
+Correct convergence,27,stability,1
+Correct convergence,28,stability,1
+Correct convergence,29,stability,1
+Correct convergence,30,stability,1
+Correct convergence,31,stability,1
+Correct convergence,32,stability,1
+Correct convergence,33,stability,1
+Correct convergence,34,stability,1
+Correct convergence,35,stability,1
+Correct convergence,36,stability,1
+Correct convergence,37,stability,1
+Correct convergence,38,stability,1
+Correct convergence,39,stability,1
+Correct convergence,40,stability,1
+Correct convergence,1,separation,0
+Correct convergence,2,separation,0
+Correct convergence,3,separation,0
+Correct convergence,4,separation,0
+Correct convergence,5,separation,0
+Correct convergence,6,separation,0
+Correct convergence,7,separation,0
+Correct convergence,8,separation,0
+Correct convergence,9,separation,0
+Correct convergence,10,separation,0
+Correct convergence,11,separation,0
+Correct convergence,12,separation,0
+Correct convergence,13,separation,0
+Correct convergence,14,separation,1
+Correct convergence,15,separation,1
+Correct convergence,16,separation,1
+Correct convergence,17,separation,1
+Correct convergence,18,separation,1
+Correct convergence,19,separation,1
+Correct convergence,20,separation,1
+Correct convergence,21,separation,1
+Correct convergence,22,separation,1
+Correct convergence,23,separation,1
+Correct convergence,24,separation,1
+Correct convergence,25,separation,1
+Correct convergence,26,separation,1
+Correct convergence,27,separation,1
+Correct convergence,28,separation,1
+Correct convergence,29,separation,1
+Correct convergence,30,separation,1
+Correct convergence,31,separation,1
+Correct convergence,32,separation,1
+Correct convergence,33,separation,1
+Correct convergence,34,separation,1
+Correct convergence,35,separation,1
+Correct convergence,36,separation,1
+Correct convergence,37,separation,1
+Correct convergence,38,separation,1
+Correct convergence,39,separation,1
+Correct convergence,40,separation,1
+Correct convergence,1,label,0
+Correct convergence,2,label,0
+Correct convergence,3,label,0
+Correct convergence,4,label,0
+Correct convergence,5,label,1
+Correct convergence,6,label,1
+Correct convergence,7,label,1
+Correct convergence,8,label,1
+Correct convergence,9,label,0
+Correct convergence,10,label,0
+Correct convergence,11,label,0
+Correct convergence,12,label,0
+Correct convergence,13,label,1
+Correct convergence,14,label,1
+Correct convergence,15,label,1
+Correct convergence,16,label,1
+Correct convergence,17,label,1
+Correct convergence,18,label,1
+Correct convergence,19,label,1
+Correct convergence,20,label,1
+Correct convergence,21,label,1
+Correct convergence,22,label,1
+Correct convergence,23,label,1
+Correct convergence,24,label,1
+Correct convergence,25,label,1
+Correct convergence,26,label,1
+Correct convergence,27,label,1
+Correct convergence,28,label,1
+Correct convergence,29,label,1
+Correct convergence,30,label,1
+Correct convergence,31,label,1
+Correct convergence,32,label,1
+Correct convergence,33,label,1
+Correct convergence,34,label,1
+Correct convergence,35,label,1
+Correct convergence,36,label,1
+Correct convergence,37,label,1
+Correct convergence,38,label,1
+Correct convergence,39,label,1
+Correct convergence,40,label,1
+Correct convergence,1,all,0
+Correct convergence,2,all,0
+Correct convergence,3,all,0
+Correct convergence,4,all,0
+Correct convergence,5,all,0
+Correct convergence,6,all,0
+Correct convergence,7,all,0
+Correct convergence,8,all,0
+Correct convergence,9,all,0
+Correct convergence,10,all,0
+Correct convergence,11,all,0
+Correct convergence,12,all,0
+Correct convergence,13,all,0
+Correct convergence,14,all,0
+Correct convergence,15,all,0
+Correct convergence,16,all,0
+Correct convergence,17,all,0
+Correct convergence,18,all,0
+Correct convergence,19,all,0
+Correct convergence,20,all,0
+Correct convergence,21,all,1
+Correct convergence,22,all,1
+Correct convergence,23,all,1
+Correct convergence,24,all,1
+Correct convergence,25,all,1
+Correct convergence,26,all,1
+Correct convergence,27,all,1
+Correct convergence,28,all,1
+Correct convergence,29,all,1
+Correct convergence,30,all,1
+Correct convergence,31,all,1
+Correct convergence,32,all,1
+Correct convergence,33,all,1
+Correct convergence,34,all,1
+Correct convergence,35,all,1
+Correct convergence,36,all,1
+Correct convergence,37,all,1
+Correct convergence,38,all,1
+Correct convergence,39,all,1
+Correct convergence,40,all,1
+Delayed convergence,1,dominance,0
+Delayed convergence,2,dominance,0
+Delayed convergence,3,dominance,0
+Delayed convergence,4,dominance,0
+Delayed convergence,5,dominance,0
+Delayed convergence,6,dominance,0
+Delayed convergence,7,dominance,0
+Delayed convergence,8,dominance,0
+Delayed convergence,9,dominance,0
+Delayed convergence,10,dominance,0
+Delayed convergence,11,dominance,0
+Delayed convergence,12,dominance,0
+Delayed convergence,13,dominance,0
+Delayed convergence,14,dominance,0
+Delayed convergence,15,dominance,0
+Delayed convergence,16,dominance,0
+Delayed convergence,17,dominance,0
+Delayed convergence,18,dominance,0
+Delayed convergence,19,dominance,0
+Delayed convergence,20,dominance,0
+Delayed convergence,21,dominance,0
+Delayed convergence,22,dominance,0
+Delayed convergence,23,dominance,0
+Delayed convergence,24,dominance,0
+Delayed convergence,25,dominance,0
+Delayed convergence,26,dominance,0
+Delayed convergence,27,dominance,0
+Delayed convergence,28,dominance,0
+Delayed convergence,29,dominance,0
+Delayed convergence,30,dominance,0
+Delayed convergence,31,dominance,0
+Delayed convergence,32,dominance,1
+Delayed convergence,33,dominance,1
+Delayed convergence,34,dominance,1
+Delayed convergence,35,dominance,1
+Delayed convergence,36,dominance,1
+Delayed convergence,37,dominance,1
+Delayed convergence,38,dominance,1
+Delayed convergence,39,dominance,1
+Delayed convergence,40,dominance,1
+Delayed convergence,1,stability,0
+Delayed convergence,2,stability,0
+Delayed convergence,3,stability,0
+Delayed convergence,4,stability,0
+Delayed convergence,5,stability,1
+Delayed convergence,6,stability,1
+Delayed convergence,7,stability,1
+Delayed convergence,8,stability,1
+Delayed convergence,9,stability,1
+Delayed convergence,10,stability,1
+Delayed convergence,11,stability,1
+Delayed convergence,12,stability,1
+Delayed convergence,13,stability,1
+Delayed convergence,14,stability,1
+Delayed convergence,15,stability,1
+Delayed convergence,16,stability,1
+Delayed convergence,17,stability,1
+Delayed convergence,18,stability,1
+Delayed convergence,19,stability,1
+Delayed convergence,20,stability,1
+Delayed convergence,21,stability,1
+Delayed convergence,22,stability,1
+Delayed convergence,23,stability,1
+Delayed convergence,24,stability,0
+Delayed convergence,25,stability,0
+Delayed convergence,26,stability,0
+Delayed convergence,27,stability,0
+Delayed convergence,28,stability,0
+Delayed convergence,29,stability,0
+Delayed convergence,30,stability,0
+Delayed convergence,31,stability,1
+Delayed convergence,32,stability,1
+Delayed convergence,33,stability,1
+Delayed convergence,34,stability,1
+Delayed convergence,35,stability,1
+Delayed convergence,36,stability,1
+Delayed convergence,37,stability,1
+Delayed convergence,38,stability,1
+Delayed convergence,39,stability,1
+Delayed convergence,40,stability,1
+Delayed convergence,1,separation,0
+Delayed convergence,2,separation,0
+Delayed convergence,3,separation,0
+Delayed convergence,4,separation,0
+Delayed convergence,5,separation,0
+Delayed convergence,6,separation,0
+Delayed convergence,7,separation,0
+Delayed convergence,8,separation,0
+Delayed convergence,9,separation,0
+Delayed convergence,10,separation,0
+Delayed convergence,11,separation,0
+Delayed convergence,12,separation,0
+Delayed convergence,13,separation,0
+Delayed convergence,14,separation,0
+Delayed convergence,15,separation,0
+Delayed convergence,16,separation,0
+Delayed convergence,17,separation,0
+Delayed convergence,18,separation,0
+Delayed convergence,19,separation,0
+Delayed convergence,20,separation,0
+Delayed convergence,21,separation,0
+Delayed convergence,22,separation,0
+Delayed convergence,23,separation,0
+Delayed convergence,24,separation,0
+Delayed convergence,25,separation,1
+Delayed convergence,26,separation,1
+Delayed convergence,27,separation,1
+Delayed convergence,28,separation,1
+Delayed convergence,29,separation,1
+Delayed convergence,30,separation,1
+Delayed convergence,31,separation,1
+Delayed convergence,32,separation,1
+Delayed convergence,33,separation,1
+Delayed convergence,34,separation,1
+Delayed convergence,35,separation,1
+Delayed convergence,36,separation,1
+Delayed convergence,37,separation,1
+Delayed convergence,38,separation,1
+Delayed convergence,39,separation,1
+Delayed convergence,40,separation,1
+Delayed convergence,1,label,0
+Delayed convergence,2,label,0
+Delayed convergence,3,label,0
+Delayed convergence,4,label,0
+Delayed convergence,5,label,1
+Delayed convergence,6,label,1
+Delayed convergence,7,label,1
+Delayed convergence,8,label,1
+Delayed convergence,9,label,1
+Delayed convergence,10,label,1
+Delayed convergence,11,label,1
+Delayed convergence,12,label,1
+Delayed convergence,13,label,1
+Delayed convergence,14,label,1
+Delayed convergence,15,label,1
+Delayed convergence,16,label,1
+Delayed convergence,17,label,1
+Delayed convergence,18,label,1
+Delayed convergence,19,label,0
+Delayed convergence,20,label,0
+Delayed convergence,21,label,0
+Delayed convergence,22,label,0
+Delayed convergence,23,label,1
+Delayed convergence,24,label,1
+Delayed convergence,25,label,1
+Delayed convergence,26,label,1
+Delayed convergence,27,label,1
+Delayed convergence,28,label,1
+Delayed convergence,29,label,1
+Delayed convergence,30,label,1
+Delayed convergence,31,label,1
+Delayed convergence,32,label,1
+Delayed convergence,33,label,1
+Delayed convergence,34,label,1
+Delayed convergence,35,label,1
+Delayed convergence,36,label,1
+Delayed convergence,37,label,1
+Delayed convergence,38,label,1
+Delayed convergence,39,label,1
+Delayed convergence,40,label,1
+Delayed convergence,1,all,0
+Delayed convergence,2,all,0
+Delayed convergence,3,all,0
+Delayed convergence,4,all,0
+Delayed convergence,5,all,0
+Delayed convergence,6,all,0
+Delayed convergence,7,all,0
+Delayed convergence,8,all,0
+Delayed convergence,9,all,0
+Delayed convergence,10,all,0
+Delayed convergence,11,all,0
+Delayed convergence,12,all,0
+Delayed convergence,13,all,0
+Delayed convergence,14,all,0
+Delayed convergence,15,all,0
+Delayed convergence,16,all,0
+Delayed convergence,17,all,0
+Delayed convergence,18,all,0
+Delayed convergence,19,all,0
+Delayed convergence,20,all,0
+Delayed convergence,21,all,0
+Delayed convergence,22,all,0
+Delayed convergence,23,all,0
+Delayed convergence,24,all,0
+Delayed convergence,25,all,0
+Delayed convergence,26,all,0
+Delayed convergence,27,all,0
+Delayed convergence,28,all,0
+Delayed convergence,29,all,0
+Delayed convergence,30,all,0
+Delayed convergence,31,all,0
+Delayed convergence,32,all,1
+Delayed convergence,33,all,1
+Delayed convergence,34,all,1
+Delayed convergence,35,all,1
+Delayed convergence,36,all,1
+Delayed convergence,37,all,1
+Delayed convergence,38,all,1
+Delayed convergence,39,all,1
+Delayed convergence,40,all,1
+Non-convergence,1,dominance,0
+Non-convergence,2,dominance,0
+Non-convergence,3,dominance,0
+Non-convergence,4,dominance,0
+Non-convergence,5,dominance,0
+Non-convergence,6,dominance,0
+Non-convergence,7,dominance,0
+Non-convergence,8,dominance,0
+Non-convergence,9,dominance,0
+Non-convergence,10,dominance,0
+Non-convergence,11,dominance,0
+Non-convergence,12,dominance,0
+Non-convergence,13,dominance,0
+Non-convergence,14,dominance,0
+Non-convergence,15,dominance,0
+Non-convergence,16,dominance,0
+Non-convergence,17,dominance,0
+Non-convergence,18,dominance,0
+Non-convergence,19,dominance,0
+Non-convergence,20,dominance,0
+Non-convergence,21,dominance,0
+Non-convergence,22,dominance,0
+Non-convergence,23,dominance,0
+Non-convergence,24,dominance,0
+Non-convergence,25,dominance,0
+Non-convergence,26,dominance,0
+Non-convergence,27,dominance,0
+Non-convergence,28,dominance,0
+Non-convergence,29,dominance,0
+Non-convergence,30,dominance,0
+Non-convergence,31,dominance,0
+Non-convergence,32,dominance,0
+Non-convergence,33,dominance,0
+Non-convergence,34,dominance,0
+Non-convergence,35,dominance,0
+Non-convergence,36,dominance,0
+Non-convergence,37,dominance,0
+Non-convergence,38,dominance,0
+Non-convergence,39,dominance,0
+Non-convergence,40,dominance,0
+Non-convergence,1,stability,0
+Non-convergence,2,stability,0
+Non-convergence,3,stability,0
+Non-convergence,4,stability,0
+Non-convergence,5,stability,1
+Non-convergence,6,stability,1
+Non-convergence,7,stability,1
+Non-convergence,8,stability,1
+Non-convergence,9,stability,1
+Non-convergence,10,stability,1
+Non-convergence,11,stability,1
+Non-convergence,12,stability,1
+Non-convergence,13,stability,1
+Non-convergence,14,stability,1
+Non-convergence,15,stability,1
+Non-convergence,16,stability,1
+Non-convergence,17,stability,1
+Non-convergence,18,stability,1
+Non-convergence,19,stability,1
+Non-convergence,20,stability,1
+Non-convergence,21,stability,1
+Non-convergence,22,stability,1
+Non-convergence,23,stability,1
+Non-convergence,24,stability,1
+Non-convergence,25,stability,1
+Non-convergence,26,stability,1
+Non-convergence,27,stability,1
+Non-convergence,28,stability,1
+Non-convergence,29,stability,1
+Non-convergence,30,stability,1
+Non-convergence,31,stability,1
+Non-convergence,32,stability,1
+Non-convergence,33,stability,1
+Non-convergence,34,stability,1
+Non-convergence,35,stability,1
+Non-convergence,36,stability,1
+Non-convergence,37,stability,1
+Non-convergence,38,stability,1
+Non-convergence,39,stability,1
+Non-convergence,40,stability,1
+Non-convergence,1,separation,0
+Non-convergence,2,separation,0
+Non-convergence,3,separation,0
+Non-convergence,4,separation,0
+Non-convergence,5,separation,0
+Non-convergence,6,separation,0
+Non-convergence,7,separation,0
+Non-convergence,8,separation,0
+Non-convergence,9,separation,0
+Non-convergence,10,separation,0
+Non-convergence,11,separation,0
+Non-convergence,12,separation,0
+Non-convergence,13,separation,0
+Non-convergence,14,separation,0
+Non-convergence,15,separation,0
+Non-convergence,16,separation,0
+Non-convergence,17,separation,0
+Non-convergence,18,separation,0
+Non-convergence,19,separation,0
+Non-convergence,20,separation,0
+Non-convergence,21,separation,0
+Non-convergence,22,separation,0
+Non-convergence,23,separation,0
+Non-convergence,24,separation,0
+Non-convergence,25,separation,0
+Non-convergence,26,separation,0
+Non-convergence,27,separation,0
+Non-convergence,28,separation,0
+Non-convergence,29,separation,0
+Non-convergence,30,separation,0
+Non-convergence,31,separation,0
+Non-convergence,32,separation,0
+Non-convergence,33,separation,0
+Non-convergence,34,separation,0
+Non-convergence,35,separation,0
+Non-convergence,36,separation,0
+Non-convergence,37,separation,0
+Non-convergence,38,separation,0
+Non-convergence,39,separation,0
+Non-convergence,40,separation,0
+Non-convergence,1,label,0
+Non-convergence,2,label,0
+Non-convergence,3,label,0
+Non-convergence,4,label,0
+Non-convergence,5,label,0
+Non-convergence,6,label,1
+Non-convergence,7,label,1
+Non-convergence,8,label,1
+Non-convergence,9,label,1
+Non-convergence,10,label,1
+Non-convergence,11,label,1
+Non-convergence,12,label,1
+Non-convergence,13,label,0
+Non-convergence,14,label,0
+Non-convergence,15,label,0
+Non-convergence,16,label,0
+Non-convergence,17,label,1
+Non-convergence,18,label,1
+Non-convergence,19,label,1
+Non-convergence,20,label,0
+Non-convergence,21,label,0
+Non-convergence,22,label,0
+Non-convergence,23,label,0
+Non-convergence,24,label,1
+Non-convergence,25,label,1
+Non-convergence,26,label,1
+Non-convergence,27,label,1
+Non-convergence,28,label,1
+Non-convergence,29,label,1
+Non-convergence,30,label,1
+Non-convergence,31,label,1
+Non-convergence,32,label,1
+Non-convergence,33,label,1
+Non-convergence,34,label,1
+Non-convergence,35,label,1
+Non-convergence,36,label,1
+Non-convergence,37,label,1
+Non-convergence,38,label,1
+Non-convergence,39,label,1
+Non-convergence,40,label,1
+Non-convergence,1,all,0
+Non-convergence,2,all,0
+Non-convergence,3,all,0
+Non-convergence,4,all,0
+Non-convergence,5,all,0
+Non-convergence,6,all,0
+Non-convergence,7,all,0
+Non-convergence,8,all,0
+Non-convergence,9,all,0
+Non-convergence,10,all,0
+Non-convergence,11,all,0
+Non-convergence,12,all,0
+Non-convergence,13,all,0
+Non-convergence,14,all,0
+Non-convergence,15,all,0
+Non-convergence,16,all,0
+Non-convergence,17,all,0
+Non-convergence,18,all,0
+Non-convergence,19,all,0
+Non-convergence,20,all,0
+Non-convergence,21,all,0
+Non-convergence,22,all,0
+Non-convergence,23,all,0
+Non-convergence,24,all,0
+Non-convergence,25,all,0
+Non-convergence,26,all,0
+Non-convergence,27,all,0
+Non-convergence,28,all,0
+Non-convergence,29,all,0
+Non-convergence,30,all,0
+Non-convergence,31,all,0
+Non-convergence,32,all,0
+Non-convergence,33,all,0
+Non-convergence,34,all,0
+Non-convergence,35,all,0
+Non-convergence,36,all,0
+Non-convergence,37,all,0
+Non-convergence,38,all,0
+Non-convergence,39,all,0
+Non-convergence,40,all,0

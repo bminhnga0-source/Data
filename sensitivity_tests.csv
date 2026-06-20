@@ -1,0 +1,5 @@
+scenario,A_lw,R_wad,R_nc,Macro_F1
+Gaussian reference,91.2,7.9,10.0,88.7
+"Laplace noise, matched variance",89.1,9.8,12.0,86.2
+"Mixed Gaussian outliers, 5% impulses",87.6,11.5,15.0,84.1
+"Imbalanced priors, 0.6/0.3/0.1",88.9,9.6,11.8,85.4

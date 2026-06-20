@@ -1,0 +1,361 @@
+case,t,behavior,confidence
+Correct convergence,1,Behavior 1,0.328593924194644
+Correct convergence,2,Behavior 1,0.33147814274919796
+Correct convergence,3,Behavior 1,0.3353061052188256
+Correct convergence,4,Behavior 1,0.34036796357139726
+Correct convergence,5,Behavior 1,0.3470289957639064
+Correct convergence,6,Behavior 1,0.3557385832010608
+Correct convergence,7,Behavior 1,0.367032071613171
+Correct convergence,8,Behavior 1,0.38151856638615667
+Correct convergence,9,Behavior 1,0.39984529037002936
+Correct convergence,10,Behavior 1,0.4226283676309862
+Correct convergence,11,Behavior 1,0.45034364820573786
+Correct convergence,12,Behavior 1,0.48318286027878105
+Correct convergence,13,Behavior 1,0.5209011088871517
+Correct convergence,14,Behavior 1,0.5627056188683534
+Correct convergence,15,Behavior 1,0.6072468730717462
+Correct convergence,16,Behavior 1,0.6527531269282536
+Correct convergence,17,Behavior 1,0.6812072955451989
+Correct convergence,18,Behavior 1,0.7024600912950941
+Correct convergence,19,Behavior 1,0.7210123512829718
+Correct convergence,20,Behavior 1,0.7368393358489836
+Correct convergence,21,Behavior 1,0.7500872341288459
+Correct convergence,22,Behavior 1,0.7610046841197827
+Correct convergence,23,Behavior 1,0.7698874147401109
+Correct convergence,24,Behavior 1,0.7770394194506091
+Correct convergence,25,Behavior 1,0.7827488211926642
+Correct convergence,26,Behavior 1,0.78727485527424
+Correct convergence,27,Behavior 1,0.7908424705882061
+Correct convergence,28,Behavior 1,0.7936417480742576
+Correct convergence,29,Behavior 1,0.7958301020873672
+Correct convergence,30,Behavior 1,0.7975358772909598
+Correct convergence,31,Behavior 1,0.7988624472873155
+Correct convergence,32,Behavior 1,0.7998922770521095
+Correct convergence,33,Behavior 1,0.8006906559657928
+Correct convergence,34,Behavior 1,0.8013089682545146
+Correct convergence,35,Behavior 1,0.8017874661340633
+Correct convergence,36,Behavior 1,0.8021575668524598
+Correct convergence,37,Behavior 1,0.8024437227573811
+Correct convergence,38,Behavior 1,0.8026649240969076
+Correct convergence,39,Behavior 1,0.8028358948124085
+Correct convergence,40,Behavior 1,0.8029680368812926
+Correct convergence,1,Behavior 2,0.42494497861979436
+Correct convergence,2,Behavior 2,0.4235513092347016
+Correct convergence,3,Behavior 2,0.42178808478429153
+Correct convergence,4,Behavior 2,0.4195663079009353
+Correct convergence,5,Behavior 2,0.4167809369617183
+Correct convergence,6,Behavior 2,0.41331120039532643
+Correct convergence,7,Behavior 2,0.4090231177221959
+Correct convergence,8,Behavior 2,0.40377535715513413
+Correct convergence,9,Behavior 2,0.3974296164330283
+Correct convergence,10,Behavior 2,0.3898663847626016
+Correct convergence,11,Behavior 2,0.38100596945843207
+Correct convergence,12,Behavior 2,0.3708328872986011
+Correct convergence,13,Behavior 2,0.35941931381858644
+Correct convergence,14,Behavior 2,0.346941052864408
+Correct convergence,15,Behavior 2,0.33367883019487554
+Correct convergence,16,Behavior 2,0.32
+Correct convergence,17,Behavior 2,0.29925411891680603
+Correct convergence,18,Behavior 2,0.2785313538351397
+Correct convergence,19,Behavior 2,0.2604244035357562
+Correct convergence,20,Behavior 2,0.24495937827915015
+Correct convergence,21,Behavior 2,0.23199748894669542
+Correct convergence,22,Behavior 2,0.22130071569725335
+Correct convergence,23,Behavior 2,0.21258489747318207
+Correct convergence,24,Behavior 2,0.20555705697930354
+Correct convergence,25,Behavior 2,0.19993873338721443
+Correct convergence,26,Behavior 2,0.19547870750877575
+Correct convergence,27,Behavior 2,0.191958422828699
+Correct convergence,28,Behavior 2,0.1891927498595247
+Correct convergence,29,Behavior 2,0.1870280267574683
+Correct convergence,30,Behavior 2,0.18533870560025958
+Correct convergence,31,Behavior 2,0.18402347010073802
+Correct convergence,32,Behavior 2,0.18300135281450797
+Correct convergence,33,Behavior 2,0.18220814487957473
+Correct convergence,34,Behavior 2,0.18159323572792144
+Correct convergence,35,Behavior 2,0.18111692317021977
+Correct convergence,36,Behavior 2,0.18074817829067644
+Correct convergence,37,Behavior 2,0.18046282095144767
+Correct convergence,38,Behavior 2,0.18024205022918993
+Correct convergence,39,Behavior 2,0.1800712726930387
+Correct convergence,40,Behavior 2,0.17993917539101248
+Correct convergence,1,Behavior 3,0.24646109718556158
+Correct convergence,2,Behavior 3,0.24497054801610046
+Correct convergence,3,Behavior 3,0.24290580999688294
+Correct convergence,4,Behavior 3,0.2400657285276675
+Correct convergence,5,Behavior 3,0.23619006727437536
+Correct convergence,6,Behavior 3,0.2309502164036128
+Correct convergence,7,Behavior 3,0.22394481066463312
+Correct convergence,8,Behavior 3,0.2147060764587092
+Correct convergence,9,Behavior 3,0.20272509319694232
+Correct convergence,10,Behavior 3,0.18750524760641218
+Correct convergence,11,Behavior 3,0.16865038233583002
+Correct convergence,12,Behavior 3,0.1459842524226178
+Correct convergence,13,Behavior 3,0.11967957729426187
+Correct convergence,14,Behavior 3,0.09035332826723863
+Correct convergence,15,Behavior 3,0.05907429673337827
+Correct convergence,16,Behavior 3,0.02724687307174639
+Correct convergence,17,Behavior 3,0.01953858553799502
+Correct convergence,18,Behavior 3,0.019008554869766138
+Correct convergence,19,Behavior 3,0.018563245181272028
+Correct convergence,20,Behavior 3,0.01820128587186625
+Correct convergence,21,Behavior 3,0.017915276924458715
+Correct convergence,22,Behavior 3,0.0176946001829638
+Correct convergence,23,Behavior 3,0.017527687786707
+Correct convergence,24,Behavior 3,0.017403523570087273
+Correct convergence,25,Behavior 3,0.017312445420121402
+Correct convergence,26,Behavior 3,0.017246437216984198
+Correct convergence,27,Behavior 3,0.017199106583094873
+Correct convergence,28,Behavior 3,0.017165502066217714
+Correct convergence,29,Behavior 3,0.017141871155164554
+Correct convergence,30,Behavior 3,0.017125417108780547
+Correct convergence,31,Behavior 3,0.0171140826119465
+Correct convergence,32,Behavior 3,0.01710637013338257
+Correct convergence,33,Behavior 3,0.01710119915463253
+Correct convergence,34,Behavior 3,0.017097796017563935
+Correct convergence,35,Behavior 3,0.017095610695717016
+Correct convergence,36,Behavior 3,0.01709425485686386
+Correct convergence,37,Behavior 3,0.017093456291171222
+Correct convergence,38,Behavior 3,0.017093025673902335
+Correct convergence,39,Behavior 3,0.017092832494552793
+Correct convergence,40,Behavior 3,0.01709278772769487
+Delayed convergence,1,Behavior 1,0.32428001337387036
+Delayed convergence,2,Behavior 1,0.33514096364564305
+Delayed convergence,3,Behavior 1,0.3406169657694176
+Delayed convergence,4,Behavior 1,0.3395563395490546
+Delayed convergence,5,Behavior 1,0.33228308043753707
+Delayed convergence,6,Behavior 1,0.32053147564821205
+Delayed convergence,7,Behavior 1,0.3070690006339335
+Delayed convergence,8,Behavior 1,0.29509201687073183
+Delayed convergence,9,Behavior 1,0.2875295041888036
+Delayed convergence,10,Behavior 1,0.28641070834991045
+Delayed convergence,11,Behavior 1,0.2924385637953944
+Delayed convergence,12,Behavior 1,0.30486515952572496
+Delayed convergence,13,Behavior 1,0.3216984519955412
+Delayed convergence,14,Behavior 1,0.34019573382520923
+Delayed convergence,15,Behavior 1,0.3575353067458388
+Delayed convergence,16,Behavior 1,0.3715174407639557
+Delayed convergence,17,Behavior 1,0.3811377596803995
+Delayed convergence,18,Behavior 1,0.38690218804588766
+Delayed convergence,19,Behavior 1,0.39080662709518277
+Delayed convergence,20,Behavior 1,0.3959748721931758
+Delayed convergence,21,Behavior 1,0.40602037202116514
+Delayed convergence,22,Behavior 1,0.4242573318560239
+Delayed convergence,23,Behavior 1,0.4529237869523352
+Delayed convergence,24,Behavior 1,0.4925870548881046
+Delayed convergence,25,Behavior 1,0.5418766292889542
+Delayed convergence,26,Behavior 1,0.5976293681612076
+Delayed convergence,27,Behavior 1,0.651694752226038
+Delayed convergence,28,Behavior 1,0.6733445556683166
+Delayed convergence,29,Behavior 1,0.6941337809612061
+Delayed convergence,30,Behavior 1,0.7141296069019418
+Delayed convergence,31,Behavior 1,0.7333536990887763
+Delayed convergence,32,Behavior 1,0.7516406008389872
+Delayed convergence,33,Behavior 1,0.7685382233801809
+Delayed convergence,34,Behavior 1,0.7832976831347443
+Delayed convergence,35,Behavior 1,0.7950100484360918
+Delayed convergence,36,Behavior 1,0.8029004171014786
+Delayed convergence,37,Behavior 1,0.8066749726998089
+Delayed convergence,38,Behavior 1,0.8067248550606405
+Delayed convergence,39,Behavior 1,0.8040518764431913
+Delayed convergence,40,Behavior 1,0.799973011962318
+Delayed convergence,1,Behavior 2,0.4467590233872186
+Delayed convergence,2,Behavior 2,0.4387843254597954
+Delayed convergence,3,Behavior 2,0.427175922397148
+Delayed convergence,4,Behavior 2,0.4140568769047845
+Delayed convergence,5,Behavior 2,0.4018215296143122
+Delayed convergence,6,Behavior 2,0.3926874051619817
+Delayed convergence,7,Behavior 2,0.38827937627243436
+Delayed convergence,8,Behavior 2,0.3893233171240458
+Delayed convergence,9,Behavior 2,0.3955060799456416
+Delayed convergence,10,Behavior 2,0.40552765793068796
+Delayed convergence,11,Behavior 2,0.4173356207676188
+Delayed convergence,12,Behavior 2,0.42849799113071585
+Delayed convergence,13,Behavior 2,0.43664499408105223
+Delayed convergence,14,Behavior 2,0.43989736145714575
+Delayed convergence,15,Behavior 2,0.4372015030208664
+Delayed convergence,16,Behavior 2,0.4285093989961721
+Delayed convergence,17,Behavior 2,0.41477027953685913
+Delayed convergence,18,Behavior 2,0.3977366030972862
+Delayed convergence,19,Behavior 2,0.3796218989538512
+Delayed convergence,20,Behavior 2,0.3626760838145564
+Delayed convergence,21,Behavior 2,0.3487595116374606
+Delayed convergence,22,Behavior 2,0.33899713090053585
+Delayed convergence,23,Behavior 2,0.3335784801397848
+Delayed convergence,24,Behavior 2,0.33174073620550165
+Delayed convergence,25,Behavior 2,0.33193626388594566
+Delayed convergence,26,Behavior 2,0.33215043563055896
+Delayed convergence,27,Behavior 2,0.32841954996706035
+Delayed convergence,28,Behavior 2,0.30770161502974536
+Delayed convergence,29,Behavior 2,0.28756548390973075
+Delayed convergence,30,Behavior 2,0.26794486390814076
+Delayed convergence,31,Behavior 2,0.24884715387302073
+Delayed convergence,32,Behavior 2,0.23048961726160846
+Delayed convergence,33,Behavior 2,0.21339700058695582
+Delayed convergence,34,Behavior 2,0.19840784216035112
+Delayed convergence,35,Behavior 2,0.18652601438322666
+Delayed convergence,36,Behavior 2,0.17860532637911428
+Delayed convergence,37,Behavior 2,0.17497855202135018
+Delayed convergence,38,Behavior 2,0.17524071716958153
+Delayed convergence,39,Behavior 2,0.17833070900145648
+Delayed convergence,40,Behavior 2,0.18284963141169347
+Delayed convergence,1,Behavior 3,0.22896096323891102
+Delayed convergence,2,Behavior 3,0.22607471089456155
+Delayed convergence,3,Behavior 3,0.2322071118334344
+Delayed convergence,4,Behavior 3,0.24638678354616098
+Delayed convergence,5,Behavior 3,0.2658953899481507
+Delayed convergence,6,Behavior 3,0.28678111918980637
+Delayed convergence,7,Behavior 3,0.30465162309363214
+Delayed convergence,8,Behavior 3,0.3155846660052224
+Delayed convergence,9,Behavior 3,0.3169644158655549
+Delayed convergence,10,Behavior 3,0.3080616337194016
+Delayed convergence,11,Behavior 3,0.29022581543698683
+Delayed convergence,12,Behavior 3,0.26663684934355913
+Delayed convergence,13,Behavior 3,0.24165655392340651
+Delayed convergence,14,Behavior 3,0.21990690471764496
+Delayed convergence,15,Behavior 3,0.2052631902332948
+Delayed convergence,16,Behavior 3,0.19997316023987227
+Delayed convergence,17,Behavior 3,0.20409196078274133
+Delayed convergence,18,Behavior 3,0.2153612088568262
+Delayed convergence,19,Behavior 3,0.22957147395096605
+Delayed convergence,20,Behavior 3,0.24134904399226786
+Delayed convergence,21,Behavior 3,0.24522011634137425
+Delayed convergence,22,Behavior 3,0.23674553724344027
+Delayed convergence,23,Behavior 3,0.21349773290787993
+Delayed convergence,24,Behavior 3,0.17567220890639373
+Delayed convergence,25,Behavior 3,0.12618710682510015
+Delayed convergence,26,Behavior 3,0.07022019620823344
+Delayed convergence,27,Behavior 3,0.01988569780690169
+Delayed convergence,28,Behavior 3,0.018953829301937966
+Delayed convergence,29,Behavior 3,0.018300735129063096
+Delayed convergence,30,Behavior 3,0.017925529189917355
+Delayed convergence,31,Behavior 3,0.017799147038202977
+Delayed convergence,32,Behavior 3,0.01786978189940442
+Delayed convergence,33,Behavior 3,0.018064776032863262
+Delayed convergence,34,Behavior 3,0.018294474704904414
+Delayed convergence,35,Behavior 3,0.01846393718068157
+Delayed convergence,36,Behavior 3,0.01849425651940708
+Delayed convergence,37,Behavior 3,0.018346475278840896
+Delayed convergence,38,Behavior 3,0.018034427769778007
+Delayed convergence,39,Behavior 3,0.017617414555352238
+Delayed convergence,40,Behavior 3,0.01717735662598854
+Non-convergence,1,Behavior 1,0.4157319463660904
+Non-convergence,2,Behavior 1,0.42947850537303334
+Non-convergence,3,Behavior 1,0.4395048475312632
+Non-convergence,4,Behavior 1,0.4445456384367456
+Non-convergence,5,Behavior 1,0.4439647252377634
+Non-convergence,6,Behavior 1,0.43783541976078627
+Non-convergence,7,Behavior 1,0.42693124648467806
+Non-convergence,8,Behavior 1,0.41262832297814606
+Non-convergence,9,Behavior 1,0.3967316924868201
+Non-convergence,10,Behavior 1,0.38124752567109255
+Non-convergence,11,Behavior 1,0.3681299398631416
+Non-convergence,12,Behavior 1,0.3590343875060148
+Non-convergence,13,Behavior 1,0.355108736400306
+Non-convergence,14,Behavior 1,0.3568484076401588
+Non-convergence,15,Behavior 1,0.3640338529758969
+Non-convergence,16,Behavior 1,0.37575826202262297
+Non-convergence,17,Behavior 1,0.3905420026373609
+Non-convergence,18,Behavior 1,0.40651935197473643
+Non-convergence,19,Behavior 1,0.4216739525752886
+Non-convergence,20,Behavior 1,0.43409327869267245
+Non-convergence,21,Behavior 1,0.4422099989548633
+Non-convergence,22,Behavior 1,0.44499977515021905
+Non-convergence,23,Behavior 1,0.4421105347338544
+Non-convergence,24,Behavior 1,0.4339069027347837
+Non-convergence,25,Behavior 1,0.42142418571273177
+Non-convergence,26,Behavior 1,0.40623771503526634
+Non-convergence,27,Behavior 1,0.3902640384843004
+Non-convergence,28,Behavior 1,0.3755190500099784
+Non-convergence,29,Behavior 1,0.363863581898812
+Non-convergence,30,Behavior 1,0.35676856587878736
+Non-convergence,31,Behavior 1,0.3551294000647536
+Non-convergence,32,Behavior 1,0.3591529488211699
+Non-convergence,33,Behavior 1,0.368331436272502
+Non-convergence,34,Behavior 1,0.3815065281263544
+Non-convergence,35,Behavior 1,0.397015514619196
+Non-convergence,36,Behavior 1,0.4129011461507839
+Non-convergence,37,Behavior 1,0.4271586401404404
+Non-convergence,38,Behavior 1,0.4379886865929832
+Non-convergence,39,Behavior 1,0.4440245228189455
+Non-convergence,40,Behavior 1,0.4445044202523862
+Non-convergence,1,Behavior 2,0.4274210236743574
+Non-convergence,2,Behavior 2,0.41995013945295856
+Non-convergence,3,Behavior 2,0.40835803667734766
+Non-convergence,4,Behavior 2,0.39384054569243343
+Non-convergence,5,Behavior 2,0.3778952771205287
+Non-convergence,6,Behavior 2,0.36216712976775184
+Non-convergence,7,Behavior 2,0.34827860442086395
+Non-convergence,8,Behavior 2,0.3376624282025735
+Non-convergence,9,Behavior 2,0.33141375579831334
+Non-convergence,10,Behavior 2,0.3301771943359748
+Non-convergence,11,Behavior 2,0.33408030632502084
+Non-convergence,12,Behavior 2,0.3427204504288081
+Non-convergence,13,Behavior 2,0.3552063175635844
+Non-convergence,14,Behavior 2,0.3702498774995213
+Non-convergence,15,Behavior 2,0.3862992508394923
+Non-convergence,16,Behavior 2,0.40169879942808984
+Non-convergence,17,Behavior 2,0.4148599204158909
+Non-convergence,18,Behavior 2,0.42442492502503726
+Non-convergence,19,Behavior 2,0.4294070964378629
+Non-convergence,20,Behavior 2,0.4292924785694089
+Non-convergence,21,Behavior 2,0.42409289529044486
+Non-convergence,22,Behavior 2,0.41434473068815697
+Non-convergence,23,Behavior 2,0.401053596191656
+Non-convergence,24,Behavior 2,0.3855905926492382
+Non-convergence,25,Behavior 2,0.36955086886327243
+Non-convergence,26,Behavior 2,0.354589067550313
+Non-convergence,27,Behavior 2,0.34224863396536337
+Non-convergence,28,Behavior 2,0.33380259555097364
+Non-convergence,29,Behavior 2,0.3301222376317909
+Non-convergence,30,Behavior 2,0.3315872224455538
+Non-convergence,31,Behavior 2,0.33804642354617737
+Non-convergence,32,Behavior 2,0.3488335158648188
+Non-convergence,33,Behavior 2,0.3628357131729862
+Non-convergence,34,Behavior 2,0.3786085620560899
+Non-convergence,35,Behavior 2,0.3945249503598314
+Non-convergence,36,Behavior 2,0.4089429585392074
+Non-convergence,37,Behavior 2,0.42037523852391645
+Non-convergence,38,Behavior 2,0.4276424471368114
+Non-convergence,39,Behavior 2,0.4299949060192456
+Non-convergence,40,Behavior 2,0.4271899377406254
+Non-convergence,1,Behavior 3,0.15684702995955213
+Non-convergence,2,Behavior 3,0.1505713551740081
+Non-convergence,3,Behavior 3,0.15213711579138917
+Non-convergence,4,Behavior 3,0.1616138158708209
+Non-convergence,5,Behavior 3,0.17813999764170785
+Non-convergence,6,Behavior 3,0.19999745047146184
+Non-convergence,7,Behavior 3,0.224790149094458
+Non-convergence,8,Behavior 3,0.24970924881928053
+Non-convergence,9,Behavior 3,0.2718545517148666
+Non-convergence,10,Behavior 3,0.28857527999293264
+Non-convergence,11,Behavior 3,0.2977897538118376
+Non-convergence,12,Behavior 3,0.2982451620651771
+Non-convergence,13,Behavior 3,0.28968494603610956
+Non-convergence,14,Behavior 3,0.2729017148603199
+Non-convergence,15,Behavior 3,0.24966689618461085
+Non-convergence,16,Behavior 3,0.2225429385492872
+Non-convergence,17,Behavior 3,0.19459807694674813
+Non-convergence,18,Behavior 3,0.1690557230002263
+Non-convergence,19,Behavior 3,0.1489189509868485
+Non-convergence,20,Behavior 3,0.13661424273791867
+Non-convergence,21,Behavior 3,0.1336971057546918
+Non-convergence,22,Behavior 3,0.14065549416162398
+Non-convergence,23,Behavior 3,0.1568358690744896
+Non-convergence,24,Behavior 3,0.1805025046159781
+Non-convergence,25,Behavior 3,0.2090249454239958
+Non-convergence,26,Behavior 3,0.2391732174144207
+Non-convergence,27,Behavior 3,0.2674873275503363
+Non-convergence,28,Behavior 3,0.29067835443904805
+Non-convergence,29,Behavior 3,0.30601418046939705
+Non-convergence,30,Behavior 3,0.31164421167565887
+Non-convergence,31,Behavior 3,0.30682417638906906
+Non-convergence,32,Behavior 3,0.2920135353140113
+Non-convergence,33,Behavior 3,0.26883285055451184
+Non-convergence,34,Behavior 3,0.23988490981755578
+Non-convergence,35,Behavior 3,0.2084595350209726
+Non-convergence,36,Behavior 3,0.17815589531000878
+Non-convergence,37,Behavior 3,0.1524661213356432
+Non-convergence,38,Behavior 3,0.13436886627020553
+Non-convergence,39,Behavior 3,0.12598057116180894
+Non-convergence,40,Behavior 3,0.12830564200698835
